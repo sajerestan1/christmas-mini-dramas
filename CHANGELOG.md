@@ -1,5 +1,12 @@
 # Changelog
 
+## BuildForge fork: production and review checks
+
+- Route all active entry points to the fork’s playbook. Keep the upstream VideoExpress UI and style maps.
+- Add fictional-cast and ad briefs, two-person continuity, per-speaker sound/lip-sync review, safe-area captions, branded end cards and private export review.
+- Add an example storyboard with a 60-second run of show. This is a workflow update, not a claim that every style was rendered live.
+
+
 ## 2.0.0 (2026-12-18): first release as christmas-mini-dramas
 
 - **New repo and name:** product **Christmas Mini Dramas**, agent persona **Christmas Mini Drama Producer**, repo `ai-playbooks/christmas-mini-dramas`, skill `skills/christmas-mini-dramas/`. The history it inherits is listed below.
